@@ -1,0 +1,25 @@
+# Python and tooling
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+.DS_Store
+
+# Model weights (downloaded or supplied locally)
+*.pt
+*.onnx
+models/
+
+# Footage, labels and run outputs (kept local)
+examples/
+demo/
+experiments/
+runs/
+*.mp4
+*.zip
+
+# Course deliverables (kept local)
+REPORT.md
+presentation/
+*.pptx
+*.pdf
